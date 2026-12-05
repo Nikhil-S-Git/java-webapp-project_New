@@ -21,8 +21,8 @@ pipeline {
         JAVA_HOME        = "/usr/lib/jvm/java-17-openjdk-amd64"
         PATH             = "${JAVA_HOME}/bin:${env.PATH}"
         APPLICATION_NAME = "java-webapp-project"
-        TOMCAT_QA_URL    = "http://54.164.52.130:8080/java-webapp-project/"
-        TOMCAT_PROD_URL  = "http://184.73.23.111:8080/java-webapp-project/"
+        TOMCAT_QA_URL    = "http://54.164.52.130:8080/demo-1.0-SNAPSHOT/"
+        TOMCAT_PROD_URL  = "http://184.73.23.111:8080/demo-1.0-SNAPSHOT/"
         NOTIFY_MAIL      = "nikhils922002@gmail.com"
     }
 
